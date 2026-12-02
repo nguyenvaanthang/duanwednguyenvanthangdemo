@@ -411,7 +411,7 @@ function initRegister() {
     form.addEventListener("submit", async function (e) {
         e.preventDefault();
         const fullName = document.getElementById("fullName").value.trim();
-        const email = document.getElementById("registerEmail").value.trim().toLowerCase();
+        const email = document.getElementById("registerEmail").value.trim();
         const password = document.getElementById("registerPassword").value;
         const phone = document.getElementById("phone").value.trim();
 
